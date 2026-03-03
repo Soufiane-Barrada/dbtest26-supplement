@@ -1,2 +1,0 @@
-└─ Scan [DataSourceExec] in:- out:5
-
